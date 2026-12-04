@@ -1,34 +1,39 @@
 {
-  "todayDate": "2026-12-03T00:00:00+02:00",
+  "todayDate": "2026-12-04T00:00:00+02:00",
   "today": [
     {
       "start": 0,
-      "end": 360,
+      "end": 240,
       "type": "NotPlanned"
     },
     {
-      "start": 360,
-      "end": 720,
+      "start": 240,
+      "end": 420,
       "type": "Definite"
     },
     {
-      "start": 720,
-      "end": 870,
+      "start": 420,
+      "end": 750,
       "type": "NotPlanned"
     },
     {
-      "start": 870,
-      "end": 1320,
+      "start": 750,
+      "end": 1110,
       "type": "Definite"
     },
     {
-      "start": 1320,
+      "start": 1110,
+      "end": 1380,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 1380,
       "end": 1440,
-      "type": "NotPlanned"
+      "type": "Definite"
     }
   ],
   "todayStatus": "ScheduleApplies",
-  "tomorrowDate": "2026-12-04T00:00:00+02:00",
+  "tomorrowDate": "2026-12-05T00:00:00+02:00",
   "tomorrow": [],
   "tomorrowStatus": "WaitingForSchedule"
 }
