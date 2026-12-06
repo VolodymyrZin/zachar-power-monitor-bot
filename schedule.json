@@ -8,16 +8,16 @@
     },
     {
       "start": 480,
-      "end": 750,
+      "end": 810,
       "type": "Definite"
     },
     {
-      "start": 750,
-      "end": 1020,
+      "start": 810,
+      "end": 960,
       "type": "NotPlanned"
     },
     {
-      "start": 1020,
+      "start": 960,
       "end": 1320,
       "type": "Definite"
     },
