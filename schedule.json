@@ -18,11 +18,11 @@
     },
     {
       "start": 930,
-      "end": 1200,
+      "end": 1140,
       "type": "NotPlanned"
     },
     {
-      "start": 1200,
+      "start": 1140,
       "end": 1440,
       "type": "Definite"
     }
