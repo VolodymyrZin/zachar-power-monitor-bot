@@ -29,6 +29,37 @@
   ],
   "todayStatus": "ScheduleApplies",
   "tomorrowDate": "2026-12-18T00:00:00+02:00",
-  "tomorrow": [],
-  "tomorrowStatus": "WaitingForSchedule"
+  "tomorrow": [
+    {
+      "start": 0,
+      "end": 120,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 120,
+      "end": 420,
+      "type": "Definite"
+    },
+    {
+      "start": 420,
+      "end": 660,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 660,
+      "end": 1080,
+      "type": "Definite"
+    },
+    {
+      "start": 1080,
+      "end": 1320,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 1320,
+      "end": 1440,
+      "type": "Definite"
+    }
+  ],
+  "tomorrowStatus": "ScheduleApplies"
 }
