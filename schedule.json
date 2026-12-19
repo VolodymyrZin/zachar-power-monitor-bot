@@ -29,6 +29,32 @@
   ],
   "todayStatus": "ScheduleApplies",
   "tomorrowDate": "2026-12-20T00:00:00+02:00",
-  "tomorrow": [],
-  "tomorrowStatus": "WaitingForSchedule"
+  "tomorrow": [
+    {
+      "start": 0,
+      "end": 450,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 450,
+      "end": 690,
+      "type": "Definite"
+    },
+    {
+      "start": 690,
+      "end": 990,
+      "type": "NotPlanned"
+    },
+    {
+      "start": 990,
+      "end": 1320,
+      "type": "Definite"
+    },
+    {
+      "start": 1320,
+      "end": 1440,
+      "type": "NotPlanned"
+    }
+  ],
+  "tomorrowStatus": "ScheduleApplies"
 }
