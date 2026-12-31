@@ -13,16 +13,16 @@
     },
     {
       "start": 240,
-      "end": 660,
+      "end": 690,
       "type": "Definite"
     },
     {
-      "start": 660,
-      "end": 870,
+      "start": 690,
+      "end": 840,
       "type": "NotPlanned"
     },
     {
-      "start": 870,
+      "start": 840,
       "end": 1290,
       "type": "Definite"
     },
@@ -34,12 +34,6 @@
   ],
   "todayStatus": "ScheduleApplies",
   "tomorrowDate": "2027-01-01T00:00:00+02:00",
-  "tomorrow": [
-    {
-      "start": 0,
-      "end": 1440,
-      "type": "NotPlanned"
-    }
-  ],
+  "tomorrow": [],
   "tomorrowStatus": "WaitingForSchedule"
 }
