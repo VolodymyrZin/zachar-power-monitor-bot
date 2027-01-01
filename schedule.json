@@ -1,39 +1,34 @@
 {
-  "todayDate": "2027-01-01T00:00:00+02:00",
+  "todayDate": "2027-01-02T00:00:00+02:00",
   "today": [
     {
       "start": 0,
       "end": 180,
-      "type": "NotPlanned"
+      "type": "Definite"
     },
     {
       "start": 180,
-      "end": 420,
-      "type": "Definite"
-    },
-    {
-      "start": 420,
-      "end": 750,
+      "end": 630,
       "type": "NotPlanned"
     },
     {
-      "start": 750,
-      "end": 1110,
+      "start": 630,
+      "end": 840,
       "type": "Definite"
     },
     {
-      "start": 1110,
-      "end": 1350,
+      "start": 840,
+      "end": 1170,
       "type": "NotPlanned"
     },
     {
-      "start": 1350,
+      "start": 1170,
       "end": 1440,
       "type": "Definite"
     }
   ],
   "todayStatus": "ScheduleApplies",
-  "tomorrowDate": "2027-01-02T00:00:00+02:00",
+  "tomorrowDate": "2027-01-03T00:00:00+02:00",
   "tomorrow": [],
   "tomorrowStatus": "WaitingForSchedule"
 }
